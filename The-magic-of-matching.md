@@ -23,5 +23,11 @@ or also
 > if we are receiving money and the purpose of the payment matches 'VFnn/nnnnn'
 > then its money received for an invoice we sent, and accounting will handle it 
 
-Right, so that leaves the interesting ones. Let's see if we can take out membership renewals. We'll expect a number of conditions there : an existing contact, an active membership, the correct amount and/or a specific reference (like a membership number).
+Right, so that leaves the interesting ones. Let's see if we can take out membership renewals. We'll expect a number of conditions there : an existing contact, an active membership, the correct amount and/or a specific reference (like a membership number). Let's break that down into pieces :
 
+* an existing contact : meaning, the bank account used is recognized and we have it linked to an existing contact
+* active membership : the contact has an active membership
+* correct amount : let's say membership fees are 25 EUR
+* reference : we have asked people to mention 'membership' and their membership number 
+
+OK, but there are potential issues here. Perhaps we have already seen the bank account but have not tied it to a contact yet. Memberships may come in different types with different prices. What defines an 'active' membership -- perhaps we should look for memberships in a particular status (like expired). How about family or organisation memberships ? What about discounts, early-bird rates, combo pricing etc ? Yes, it can get complex. Here's where probabilities can help, by allowing each element to contribute to the total probability of the match.
