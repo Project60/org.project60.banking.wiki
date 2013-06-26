@@ -15,5 +15,13 @@ A couple of remarks and observations of how people match stuff 'manually' :
 
 Here's some examples. First off, let's throw away uninteresting BTXs :
 
-> if we are paying (BTX.amount < 0) and the purpose of the payment has the form NNN/NNNN/NNNNN, the type of BTX is 'paying a supplier' and there is no CTX
+> if we are paying (BTX.amount < 0) and the purpose of the payment has the form 'NNN/NNNN/NNNNN'
+> then the type of BTX is 'paying a supplier' and there is no CTX
+
+or also
+
+> if we are receiving money and the purpose of the payment matches 'VFnn/nnnnn'
+> then its money received for an invoice we sent, and accounting will handle it 
+
+Right, so that leaves the interesting ones. Let's see if we can take out membership renewals. We'll expect a number of conditions there : an existing contact, an active membership, the correct amount and/or a specific reference (like a membership number).
 
