@@ -16,7 +16,7 @@ SELECT id FROM civicrm_option_value WHERE label='Import plugin';
 ```
   2. ...and the CSV Importer class ID
 ```
-SELECT id FROM civicrm_option_value WHERE label='CRM_Banking_PluginImpl_CSVImporter';
+SELECT id FROM civicrm_option_value WHERE value = 'CRM_Banking_PluginImpl_CSVImporter';
 => 745
 ```
   3. Now we can create an (unconfigured) plugin instance
