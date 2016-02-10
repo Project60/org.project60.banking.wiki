@@ -38,3 +38,5 @@ UPDATE civicrm_bank_plugin_instance SET config='<json config string>' WHERE id=<
 1. Importers
  1. [CSV-Importer](https://github.com/Project60/CiviBanking/wiki/CSV-Importer#configuration)
  2. Dummy Importer
+
+Also refer to the [Getting Started with CiviBanking](https://github.com/Project60/org.project60.banking/blob/master/doc/civibanking-getting-started.md).
